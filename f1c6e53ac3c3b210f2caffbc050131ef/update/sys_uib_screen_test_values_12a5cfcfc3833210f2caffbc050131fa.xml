@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent/>
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "activityLogs": null,
+        "detailsContext": null,
+        "fields": null,
+        "forcedViewName": null,
+        "inputExtraParams": null,
+        "inputQuery": null,
+        "inputSysId": null,
+        "inputTable": null,
+        "isMappedToAppShell": true,
+        "screen": null,
+        "shouldSuppressGlobalEvents": true,
+        "userPrefs": null,
+        "view": "workspace-sgg-sigefic-workspace-0"
+    },
+    "table": "x_1549893_sigefic_contrato",
+    "sysId": "b60047c3c3833210f2caffbc05013182",
+    "query": null,
+    "extraParams": null,
+    "views": null,
+    "selectedTab": null
+}</macroponent_config>
+        <screen display_value="Contrato Record Page">a3bb2236c30fb210f2caffbc050131da</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 18:14:52</sys_created_on>
+        <sys_id>12a5cfcfc3833210f2caffbc050131fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_12a5cfcfc3833210f2caffbc050131fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 18:14:52</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

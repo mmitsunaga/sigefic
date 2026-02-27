@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message">
+    <sys_rest_message action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <authentication_type>no_authentication</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <description>Consulta os dados de uma pessoa física pelo número do cpf</description>
+        <name>Goiás - Corporativo Pessoas Api</name>
+        <oauth2_profile/>
+        <protocol_name/>
+        <rest_endpoint>https://apihomolog.go.gov.br/corporativo/pessoas/query/v1.0</rest_endpoint>
+        <sys_class_name>sys_rest_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 11:23:51</sys_created_on>
+        <sys_id>e160b25fc3cf7210f2caffbc05013171</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Goiás - Corporativo Pessoas Api</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_rest_message_e160b25fc3cf7210f2caffbc05013171</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 14:53:56</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message>
+</record_update>

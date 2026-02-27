@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2c0cd41fc34f3210f2caffbc0501317c" label="Contrato - Catálogo de Serviço" max_length="40" name="x_1549893_sigefic_servico_contrato" type="collection">
+        <element label="Contrato" max_length="32" name="u_id_contrato" reference="x_1549893_sigefic_contrato" type="reference"/>
+    </element>
+</database>

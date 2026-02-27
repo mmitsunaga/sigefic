@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1427e17ac3c3b210f2caffbc050131a2" label="Contrato" max_length="40" name="x_1549893_sigefic_contrato" text_index="true" type="collection">
+        <element label="Data Final de Vigência" mandatory="true" max_length="255" name="u_data_final_de_vigencia" type="glide_date"/>
+        <element label="Descrição do Objeto" mandatory="true" max_length="2048" name="u_desc_objeto" type="string"/>
+        <element label="Órgão Responsável" mandatory="true" max_length="32" name="u_id_orgao_responsavel" reference="core_company" type="reference"/>
+        <element label="Contrato Original" max_length="32" name="u_id_contrato_original" reference="x_1549893_sigefic_contrato" type="reference"/>
+        <element label="Data de Inicio de Vigência" mandatory="true" max_length="255" name="u_data_de_inicio_de_vigencia" type="glide_date"/>
+        <element label="Qtde Meses Vigência" mandatory="true" max_length="40" name="u_qtde_meses_vigencia" type="integer"/>
+        <element label="Fornecedor" mandatory="true" max_length="32" name="u_id_fornecedor" reference="x_1549893_sigefic_fornecedor" type="reference"/>
+        <element display="true" label="Nome do Contrato" max_length="250" name="u_nome_contrato" read_only="true" type="string"/>
+        <element label="Número processo SEI" mandatory="true" max_length="15" name="u_numr_processo_sei" type="string"/>
+        <element label="Número SEI Gestão" max_length="15" name="u_numr_gestao_sei" type="string"/>
+        <element label="Valor Total Contrato" mandatory="true" max_length="38" name="u_valr_total_contrato" type="currency"/>
+        <element label="Qtde de aditivos" max_length="40" name="u_qtde_aditivos" type="integer"/>
+        <element label="Número do Contrato" mandatory="true" max_length="20" name="u_numr_contrato" type="string"/>
+        <element label="Tipo Contrato" mandatory="true" max_length="32" name="u_id_tipo_contrato" reference="x_1549893_sigefic_tipo_contrato" type="reference"/>
+        <index name="index">
+            <element name="u_id_contrato_original"/>
+        </index>
+        <index name="index2">
+            <element name="u_id_fornecedor"/>
+        </index>
+        <index name="index3">
+            <element name="u_id_orgao_responsavel"/>
+        </index>
+        <index name="index4">
+            <element name="u_id_tipo_contrato"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="77ebadf2c307b210f2caffbc05013165" label="Item do Contrato" max_length="40" name="x_1549893_sigefic_item_contrato" text_index="true" type="collection">
+        <element label="Contrato" mandatory="true" max_length="32" name="u_id_contrato" reference="x_1549893_sigefic_contrato" type="reference"/>
+        <element label="Número do Item" mandatory="true" max_length="40" name="u_numr_item" type="integer"/>
+        <element display="true" label="Nome Resumido" max_length="120" name="u_nome_resumido" type="string"/>
+        <element label="Quantidade" mandatory="true" max_length="40" name="u_qtde_item_contrato" type="decimal"/>
+        <element label="Unidade de Medida" mandatory="true" max_length="32" name="u_id_unidade_medida" reference="x_1549893_sigefic_unidade_medida" type="reference"/>
+        <element label="Valor Total" max_length="40" name="u_valr_total" type="currency"/>
+        <element label="Descrição" mandatory="true" max_length="1024" name="u_desc_item_contrato" type="string"/>
+        <element label="Observação" max_length="1024" name="u_info_observacao" type="string"/>
+        <element label="Valor Unitário" mandatory="true" max_length="38" name="u_valr_unitario" type="currency"/>
+        <index name="index">
+            <element name="u_id_contrato"/>
+        </index>
+        <index name="index2">
+            <element name="u_id_unidade_medida"/>
+        </index>
+    </element>
+</database>

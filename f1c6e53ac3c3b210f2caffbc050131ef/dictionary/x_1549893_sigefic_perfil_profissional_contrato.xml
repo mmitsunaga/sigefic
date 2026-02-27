@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6b92178bc3073210f2caffbc05013157" label="Contrato - Perfil Profissional" max_length="40" name="x_1549893_sigefic_perfil_profissional_contrato" type="collection">
+        <element label="Código" max_length="10" name="u_codg_perfil_profissional" type="string"/>
+        <element label="Perfil Profissional" max_length="32" name="u_id_perfil_profissional" reference="x_1549893_sigefic_perfil_profissional" type="reference"/>
+        <element label="Contrato" max_length="32" name="u_id_contrato" reference="x_1549893_sigefic_contrato" type="reference"/>
+        <element label="Fator de Ajuste" max_length="38" name="u_numr_fator_ajuste" type="decimal"/>
+        <index name="index">
+            <element name="u_id_contrato"/>
+        </index>
+        <index name="index2">
+            <element name="u_id_perfil_profissional"/>
+        </index>
+    </element>
+</database>

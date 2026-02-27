@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1549893_sigefic.PessoaJuridicaUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>PessoaJuridicaUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var PessoaJuridicaUtils = Class.create();
+PessoaJuridicaUtils.prototype = {
+    formatarCNPJ: function(cnpj){
+		return cnpj.toString().replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
+	},
+	somenteNumerosCNPJ: function (cpnj){
+		return cnpj.replace(/\D/g, "");
+	},
+	isPublic: true,
+    type: 'PessoaJuridicaUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 17:34:21</sys_created_on>
+        <sys_id>f2d5c427c38bb210f2caffbc05013143</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>PessoaJuridicaUtils</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_script_include_f2d5c427c38bb210f2caffbc05013143</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 17:42:53</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_script_include_f2d5c427c38bb210f2caffbc05013143</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_1549893_sigefic.PessoaJuridicaUtils&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;PessoaJuridicaUtils&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var PessoaJuridicaUtils = Class.create();
+PessoaJuridicaUtils.prototype = {
+    formatarCNPJ: function(cnpj){
+		return cnpj.toString().replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
+	},
+	somenteNumerosCNPJ: function (cpnj){
+		return cnpj.replace(/\D/g, "");
+	},
+	isPublic: true,
+    type: 'PessoaJuridicaUtils'
+};]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-02-19 17:34:21&lt;/sys_created_on&gt;&lt;sys_id&gt;f2d5c427c38bb210f2caffbc05013143&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;PessoaJuridicaUtils&lt;/sys_name&gt;&lt;sys_package display_value="Sigefic" source="x_1549893_sigefic"&gt;f1c6e53ac3c3b210f2caffbc050131ef&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Sigefic"&gt;f1c6e53ac3c3b210f2caffbc050131ef&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_f2d5c427c38bb210f2caffbc05013143&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-02-19 17:42:53&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-9547721</payload_hash>
+        <record_name>PessoaJuridicaUtils</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 17:42:53</sys_created_on>
+        <sys_id>2fe7c42bc38bb210f2caffbc0501318f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c76ff5ee00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 17:42:53</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>ebe7c42bcc8bb2108912c3995c0e478e</update_guid>
+        <update_guid_history>ebe7c42bcc8bb2108912c3995c0e478e:-9547721,ccb7042b068bb210b30731c822d56d3f:977823230,34a740e72a8bb210aecb5430d7a46c82:-1878127410,d0f60ca71a8bb210e69a14bb5d16c8d2:-147479179,de464067a58bb210fc6a0bded2ce767b:-1475078556,2af5c827928bb210dafedca53dd06018:332388581</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 17:52:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>263e242b3ec54b88a351f8bdf958dc40</sys_id>
+        <sys_metadata>f2d5c427c38bb210f2caffbc05013143</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>PessoaJuridicaUtils</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_script_include_f2d5c427c38bb210f2caffbc05013143</sys_update_name>
+        <sys_update_version display_value="sys_script_include_f2d5c427c38bb210f2caffbc05013143">2fe7c42bc38bb210f2caffbc0501318f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 17:52:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

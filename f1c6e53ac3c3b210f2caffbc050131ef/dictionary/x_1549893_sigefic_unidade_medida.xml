@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2bedadf6c307b210f2caffbc050131f7" label="Unidade de Medida" max_length="40" name="x_1549893_sigefic_unidade_medida" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Descrição" mandatory="true" max_length="120" name="u_desc_unidade" type="string"/>
+        <element display="true" label="Sigla" mandatory="true" max_length="8" name="u_sigl_unidade" type="string"/>
+    </element>
+</database>

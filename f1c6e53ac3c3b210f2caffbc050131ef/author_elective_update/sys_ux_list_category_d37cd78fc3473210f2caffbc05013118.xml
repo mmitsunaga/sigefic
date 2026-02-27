@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="DELETE">
+        <active>true</active>
+        <configuration display_value="SGG Sigefic Workspace_menu_config">077c978fc3473210f2caffbc050131f2</configuration>
+        <description/>
+        <order>300</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d37cd78fc3473210f2caffbc05013118</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Ordem de Serviço</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_list_category_d37cd78fc3473210f2caffbc05013118</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:36</sys_updated_on>
+        <title>Ordem de Serviço</title>
+    </sys_ux_list_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ux_list_category_d37cd78fc3473210f2caffbc05013118</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category"><sys_ux_list_category action="INSERT_OR_UPDATE"><active>true</active><configuration display_value="SGG Sigefic Workspace_menu_config">077c978fc3473210f2caffbc050131f2</configuration><description/><order>300</order><sys_class_name>sys_ux_list_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d37cd78fc3473210f2caffbc05013118</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Ordem de Serviço</sys_name><sys_overrides/><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ux_list_category_d37cd78fc3473210f2caffbc05013118</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:36</sys_updated_on><title>Ordem de Serviço</title></sys_ux_list_category></record_update>]]></payload>
+        <payload_hash>-263211975</payload_hash>
+        <record_name>Ordem de Serviço</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:36</sys_created_on>
+        <sys_id>537cd78fc3473210f2caffbc0501311b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c725198dc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:36</sys_updated_on>
+        <type>UX List Category</type>
+        <update_guid>137cd78fa8473210af0256636f2a8a1a</update_guid>
+        <update_guid_history>137cd78fa8473210af0256636f2a8a1a:-263211975</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:26:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_list_category">sys_ux_list_category</sys_db_object>
+        <sys_id>065d25c5de3e428f8967249dac38fe21</sys_id>
+        <sys_metadata>d37cd78fc3473210f2caffbc05013118</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Ordem de Serviço</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ux_list_category_d37cd78fc3473210f2caffbc05013118</sys_update_name>
+        <sys_update_version display_value="sys_ux_list_category_d37cd78fc3473210f2caffbc05013118">537cd78fc3473210f2caffbc0501311b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:26:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
