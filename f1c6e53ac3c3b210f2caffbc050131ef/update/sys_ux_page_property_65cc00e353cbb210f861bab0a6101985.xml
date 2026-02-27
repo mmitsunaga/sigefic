@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Tabs Configuration</description>
+        <name>chrome_tab</name>
+        <page display_value="SGG Sigefic Workspace">a5cc00e3a2cbb210fb0a286ce8033e97</page>
+        <required_translations>[ {
+  "message" : "New Contrato",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Fornecedor",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Ordem de Serviço",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Perfil Profissional",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Solicitação de Serviço",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Tipo de Contrato",
+  "code" : "",
+  "comment" : ""
+}, {
+  "message" : "New Unidade de Medida",
+  "code" : "",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 18:04:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>65cc00e353cbb210f861bab0a6101985</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_page_property_65cc00e353cbb210f861bab0a6101985</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 18:04:09</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1549893_sigefic.a5cc00e3a2cbb210fb0a286ce8033e97.root.global.chrome_tab</unique_name>
+        <value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New Contrato"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_contrato","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_contrato","canCreate":true}}},{"label":{"translatable":true,"message":"New Fornecedor"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_fornecedor","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_fornecedor","canCreate":true}}},{"label":{"translatable":true,"message":"New Ordem de Serviço"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_ordem_servico","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_ordem_servico","canCreate":true}}},{"label":{"translatable":true,"message":"New Perfil Profissional"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_perfil_profissional","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_perfil_profissional","canCreate":true}}},{"label":{"translatable":true,"message":"New Solicitação de Serviço"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_solicitacao_servico","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_solicitacao_servico","canCreate":true}}},{"label":{"translatable":true,"message":"New Tipo de Contrato"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_tipo_contrato","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_tipo_contrato","canCreate":true}}},{"label":{"translatable":true,"message":"New Unidade de Medida"},"routeInfo":{"route":"record","fields":{"table":"x_1549893_sigefic_unidade_medida","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1549893_sigefic_unidade_medida","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=65cc00e353cbb210f861bab0a6101985"/>
+</record_update>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1549893_sigefic.ConsultarPessoaJuridicaPorCNPJ</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>Consulta dos dados de um fornecedor pelo seu CNPJ através de uma API externa</description>
+        <mobile_callable>false</mobile_callable>
+        <name>ConsultarPessoaJuridicaPorCNPJ</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ConsultarPessoaJuridicaPorCNPJ = Class.create();
+ConsultarPessoaJuridicaPorCNPJ.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    consultarPorCnpj: function() {
+		var cnpj = this.getParameter("sysparm_cnpj");
+		var clientId = "ZUlmRkZZdGNOel8zbjVXM2NuS2FxOWRGd0g0YTpXemZybUZTeWxtdVZYTktqTkF4QmVXbU1CbUVh";
+		try {
+			
+			var requestToken = new sn_ws.RESTMessageV2('Goiás - Gerar Token Wso2', 'Default POST');
+			requestToken.setStringParameterNoEscape('clientId', clientId);
+			var response = requestToken.execute();
+			var responseBody = response.getBody();
+			var json = JSON.parse(responseBody);
+			
+			var requestPessoa = new sn_ws.RESTMessageV2('Goiás - Corporativo Pessoas Api', 'Default POST');
+			requestPessoa.setStringParameterNoEscape('token', json.access_token);
+			var payload = {"query": "query { findPessoaJuridicaByCnpj(cnpj: \"" + cnpj + "\") { cnpj nomeFantasia razaoSocial id }}"};
+			requestPessoa.setRequestBody(JSON.stringify(payload));			
+			response = requestPessoa.execute();
+			
+			responseBody = response.getBody();	
+			json = JSON.parse(responseBody);
+			return JSON.stringify(json.data.findPessoaJuridicaByCnpj);
+			
+		} catch(ex) {
+			var message = ex.message;
+			gs.info(message);
+		}		
+	},	
+    type: 'ConsultarPessoaJuridicaPorCNPJ'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 01:39:18</sys_created_on>
+        <sys_id>3b8a2c9bc3cf3210f2caffbc05013183</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_name>ConsultarPessoaJuridicaPorCNPJ</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_script_include_3b8a2c9bc3cf3210f2caffbc05013183</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 17:03:25</sys_updated_on>
+    </sys_script_include>
+</record_update>

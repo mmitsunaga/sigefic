@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1549893_sigefic.user" name="x_1549893_sigefic.user">06c6293ac3c3b210f2caffbc0501310d</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 16:41:51</sys_created_on>
+        <sys_id>8ec6293ac3c3b210f2caffbc0501310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>06c6293ac3c3b210f2caffbc0501310d</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_embedded_help_role_8ec6293ac3c3b210f2caffbc0501310f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 16:41:51</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config">
+    <sys_ux_app_config action="DELETE">
+        <active>true</active>
+        <custom_icon/>
+        <default_route_type/>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <encode_query_string>false</encode_query_string>
+        <icon/>
+        <landing_path>home</landing_path>
+        <name>SGG Sigefic Workspace App Config</name>
+        <prefetch_limits/>
+        <sys_class_name>sys_ux_app_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:31</sys_created_on>
+        <sys_id>b17c178f96473210f48ed597ef3d50bf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SGG Sigefic Workspace App Config</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_app_config_b17c178f96473210f48ed597ef3d50bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:31</sys_updated_on>
+    </sys_ux_app_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ux_app_config_b17c178f96473210f48ed597ef3d50bf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config"><sys_ux_app_config action="INSERT_OR_UPDATE"><active>true</active><custom_icon/><default_route_type/><description/><disable_auto_reflow>false</disable_auto_reflow><encode_query_string>false</encode_query_string><icon/><landing_path>home</landing_path><name>SGG Sigefic Workspace App Config</name><prefetch_limits/><sys_class_name>sys_ux_app_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:31</sys_created_on><sys_id>b17c178f96473210f48ed597ef3d50bf</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SGG Sigefic Workspace App Config</sys_name><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ux_app_config_b17c178f96473210f48ed597ef3d50bf</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:31</sys_updated_on></sys_ux_app_config></record_update>]]></payload>
+        <payload_hash>-675082949</payload_hash>
+        <record_name>SGG Sigefic Workspace App Config</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:26:36</sys_created_on>
+        <sys_id>ec0dc09fc3cb3210f2caffbc05013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c7313b06d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:26:36</sys_updated_on>
+        <type>UX App Configuration</type>
+        <update_guid>ac0dc09f68cb32103dc230255f05f114</update_guid>
+        <update_guid_history>ac0dc09f68cb32103dc230255f05f114:-675082949</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:26:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_config">sys_ux_app_config</sys_db_object>
+        <sys_id>216dd34cfabd497e9c58dd0496e42401</sys_id>
+        <sys_metadata>b17c178f96473210f48ed597ef3d50bf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SGG Sigefic Workspace App Config</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ux_app_config_b17c178f96473210f48ed597ef3d50bf</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_config_b17c178f96473210f48ed597ef3d50bf">ec0dc09fc3cb3210f2caffbc05013114</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:26:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

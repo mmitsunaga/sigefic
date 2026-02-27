@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Perfil Profissional">448c5b8fc3473210f2caffbc05013107</ais_search_source>
+        <label>Perfil Profissional</label>
+        <name>Perfil Profissional</name>
+        <order>400</order>
+        <search_context_config display_value="SGG Sigefic Workspace AI Search Configuration">6dcc00e30ecbb210243be9fe94ad028d</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 18:04:10</sys_created_on>
+        <sys_id>53cc04e3c3cbb210f2caffbc05013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Perfil Profissional</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_search_filter_53cc04e3c3cbb210f2caffbc05013125</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 18:04:10</sys_updated_on>
+    </sys_search_filter>
+</record_update>

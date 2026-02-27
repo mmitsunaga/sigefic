@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">85cb2636c30fb210f2caffbc050131f8</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d5cb6636c30fb210f2caffbc05013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>par_dashboard_widget_d5cb6636c30fb210f2caffbc05013126</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:16</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>par_dashboard_widget_d5cb6636c30fb210f2caffbc05013126</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">85cb2636c30fb210f2caffbc050131f8</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-17 21:43:16</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d5cb6636c30fb210f2caffbc05013126</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>par_dashboard_widget_d5cb6636c30fb210f2caffbc05013126</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-17 21:43:16</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-559119864</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:16</sys_created_on>
+        <sys_id>99cb6636c30fb210f2caffbc05013129</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6d8ebbd40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:16</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>59cb6636e10fb21002123abe02b5b728</update_guid>
+        <update_guid_history>59cb6636e10fb21002123abe02b5b728:-559119864</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">29cba636c30fb210f2caffbc05013107</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:18</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>3271c6c119f74b049885c0cc750ce904</sys_id>
+        <sys_metadata>d5cb6636c30fb210f2caffbc05013126</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_d5cb6636c30fb210f2caffbc05013126</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_d5cb6636c30fb210f2caffbc05013126">99cb6636c30fb210f2caffbc05013129</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

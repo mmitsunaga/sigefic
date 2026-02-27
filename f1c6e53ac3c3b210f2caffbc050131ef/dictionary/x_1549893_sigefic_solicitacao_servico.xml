@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="4a8f25fac307b210f2caffbc0501312f" label="Solicitação de Serviço" max_length="40" name="x_1549893_sigefic_solicitacao_servico" text_index="true" type="collection">
+        <element label="Item do Contrato" max_length="32" name="u_id_item_contrato" reference="x_1549893_sigefic_item_contrato" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Contrato" max_length="32" name="u_id_contrato" reference="x_1549893_sigefic_contrato" type="reference"/>
+        <index name="index">
+            <element name="u_id_contrato"/>
+        </index>
+        <index name="index2">
+            <element name="u_id_item_contrato"/>
+        </index>
+    </element>
+</database>

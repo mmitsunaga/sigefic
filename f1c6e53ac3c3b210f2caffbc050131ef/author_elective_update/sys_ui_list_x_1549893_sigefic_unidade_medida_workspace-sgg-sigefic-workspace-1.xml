@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_1549893_sigefic_unidade_medida" version="2" view="workspace-sgg-sigefic-workspace-1">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>2a8cdf8fc3473210f2caffbc050131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_desc_unidade</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>ae8cdf8fc3473210f2caffbc050131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_sigl_unidade</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>268cdf8fc3473210f2caffbc050131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>aa8cdf8fc3473210f2caffbc050131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>228cdf8fc3473210f2caffbc050131b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_id>a68cdf8fc3473210f2caffbc050131b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1549893_sigefic_unidade_medida</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2a8cdf8fc3473210f2caffbc050131ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1549893_sigefic_unidade_medida</sys_name>
+            <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+            <sys_update_name>sys_ui_list_x_1549893_sigefic_unidade_medida_workspace-sgg-sigefic-workspace-1</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace SGG Sigefic Workspace 1" name="workspace-sgg-sigefic-workspace-1">b17c178f484732103d879cd0e4c536b5</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ui_list_x_1549893_sigefic_unidade_medida_workspace-sgg-sigefic-workspace-1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_1549893_sigefic_unidade_medida" version="2" view="workspace-sgg-sigefic-workspace-1"><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>number</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>2a8cdf8fc3473210f2caffbc050131ae</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>u_desc_unidade</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>1</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>ae8cdf8fc3473210f2caffbc050131ae</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>u_sigl_unidade</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>2</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>268cdf8fc3473210f2caffbc050131af</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_created_on</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>3</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>aa8cdf8fc3473210f2caffbc050131af</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_updated_on</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>5</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>228cdf8fc3473210f2caffbc050131b0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_updated_by</element><list_id display_value="x_1549893_sigefic_unidade_medida" element="NULL" name="x_1549893_sigefic_unidade_medida" parent="NULL" relationship="NULL" sys_domain="global" view="b17c178f484732103d879cd0e4c536b5">2a8cdf8fc3473210f2caffbc050131ad</list_id><max_value>false</max_value><min_value>false</min_value><position>6</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_id>a68cdf8fc3473210f2caffbc050131b0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on></sys_ui_list_element><sys_ui_list action="INSERT_OR_UPDATE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_1549893_sigefic_unidade_medida</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2a8cdf8fc3473210f2caffbc050131ad</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1549893_sigefic_unidade_medida</sys_name><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ui_list_x_1549893_sigefic_unidade_medida_workspace-sgg-sigefic-workspace-1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:49</sys_updated_on><sys_user/><view display_value="Workspace SGG Sigefic Workspace 1" name="workspace-sgg-sigefic-workspace-1">b17c178f484732103d879cd0e4c536b5</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>1545674281</payload_hash>
+        <record_name>Unidade de Medida</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:49</sys_created_on>
+        <sys_id>ee8c13cfc3473210f2caffbc05013124</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c7251cea50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:49</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>ea8c13cf614732109cf4105725084f17</update_guid>
+        <update_guid_history>ea8c13cf614732109cf4105725084f17:1545674281</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:25:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>16cd7f3e9f324d10a58f89519c2dae89</sys_id>
+        <sys_metadata>2a8cdf8fc3473210f2caffbc050131ad</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1549893_sigefic_unidade_medida</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent display_value="Unidade de Medida">2bedadf6c307b210f2caffbc050131f7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_1549893_sigefic_unidade_medida_workspace-sgg-sigefic-workspace-1</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_1549893_sigefic_unidade_medida_workspace-sgg-sigefic-workspace-1">ee8c13cfc3473210f2caffbc05013124</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:25:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

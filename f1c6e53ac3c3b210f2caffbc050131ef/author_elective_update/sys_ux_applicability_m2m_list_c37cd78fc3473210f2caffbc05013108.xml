@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="DELETE">
+        <active>true</active>
+        <applicability display_value="Audience for app sigefic-workspace">077c978fc3473210f2caffbc050131d6</applicability>
+        <list/>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:35</sys_created_on>
+        <sys_id>c37cd78fc3473210f2caffbc05013108</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_c37cd78fc3473210f2caffbc05013108</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:35</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ux_applicability_m2m_list_c37cd78fc3473210f2caffbc05013108</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list"><sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE"><active>true</active><applicability display_value="Audience for app sigefic-workspace">077c978fc3473210f2caffbc050131d6</applicability><list/><order>100</order><sys_class_name>sys_ux_applicability_m2m_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:35</sys_created_on><sys_id>c37cd78fc3473210f2caffbc05013108</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ux_applicability_m2m_list_c37cd78fc3473210f2caffbc05013108</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:35</sys_updated_on></sys_ux_applicability_m2m_list></record_update>]]></payload>
+        <payload_hash>-54991744</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:26:34</sys_created_on>
+        <sys_id>dc0d809fc3cb3210f2caffbc05013142</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c7313aaad0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:26:34</sys_updated_on>
+        <type>List Applicability</type>
+        <update_guid>477cd78f3f473210593a353e8012a70b</update_guid>
+        <update_guid_history>477cd78f3f473210593a353e8012a70b:-907491814,477cd78f3f473210593a353e8012a70b:-907491814</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:26:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_applicability_m2m_list">sys_ux_applicability_m2m_list</sys_db_object>
+        <sys_id>0788b7d68a344df080e07b712be78900</sys_id>
+        <sys_metadata>c37cd78fc3473210f2caffbc05013108</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ux_applicability_m2m_list_c37cd78fc3473210f2caffbc05013108</sys_update_name>
+        <sys_update_version display_value="sys_ux_applicability_m2m_list_c37cd78fc3473210f2caffbc05013108">dc0d809fc3cb3210f2caffbc05013142</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:26:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

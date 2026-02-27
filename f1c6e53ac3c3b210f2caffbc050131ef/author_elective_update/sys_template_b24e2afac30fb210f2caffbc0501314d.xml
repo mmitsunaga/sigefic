@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="DELETE">
+        <active>true</active>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>TEMPLATE3</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:54:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b24e2afac30fb210f2caffbc0501314d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TEMPLATE3</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_template_b24e2afac30fb210f2caffbc0501314d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:54:29</sys_updated_on>
+        <table>x_1549893_sigefic_contrato</table>
+        <template>u_data_de_inicio_de_vigencia=2024-08-30^u_data_final_de_vigencia=2025-08-29^u_desc_objeto=Prestação de serviços desenvolvimento, manutenção e sustentação de software, por alocação de perfil profissional de TI vinculado ao alcance de resultados, sem dedicação exclusiva de mão de obra, sob demanda, futura e eventual, com vistas a executar atividades de projeto, construção, testes, implantação, evolução, manutenção, sustentação e garantia de qualidade relacionadas ao ciclo de vida de software, adotando-se práticas ágeis aderentes ao processo de software, com a finalidade de atender as necessidades do CONTRATANTE, que serão prestados nas condições estabelecidas no Termo de Referência, anexo do Edital, durante o período de 12 (doze) meses, prorrogável até 60 (sessenta).^u_id_tipo_contrato=2295fd3ac347b210f2caffbc0501313d^u_nome_contrto=32/2024/SGG - M.I. MONTREAL INFORMATICA S.A^u_numr_contrato=32/2024 - SGG^u_numr_processo_sei=202418037008248^u_qtde_meses_vigencia=12^u_valr_total_contrato=USD;17830065,38^EQ</template>
+        <user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user>
+        <view/>
+    </sys_template>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_template_b24e2afac30fb210f2caffbc0501314d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template"><sys_template action="INSERT_OR_UPDATE"><active>true</active><global>false</global><group/><groups/><link_element/><name>TEMPLATE3</name><next/><next_child/><roles/><short_description/><show_on_template_bar>true</show_on_template_bar><stand_alone>false</stand_alone><sys_class_name>sys_template</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-17 21:54:29</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b24e2afac30fb210f2caffbc0501314d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TEMPLATE3</sys_name><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_template_b24e2afac30fb210f2caffbc0501314d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-17 21:54:29</sys_updated_on><table>x_1549893_sigefic_contrato</table><template>u_data_de_inicio_de_vigencia=2024-08-30^u_data_final_de_vigencia=2025-08-29^u_desc_objeto=Prestação de serviços desenvolvimento, manutenção e sustentação de software, por alocação de perfil profissional de TI vinculado ao alcance de resultados, sem dedicação exclusiva de mão de obra, sob demanda, futura e eventual, com vistas a executar atividades de projeto, construção, testes, implantação, evolução, manutenção, sustentação e garantia de qualidade relacionadas ao ciclo de vida de software, adotando-se práticas ágeis aderentes ao processo de software, com a finalidade de atender as necessidades do CONTRATANTE, que serão prestados nas condições estabelecidas no Termo de Referência, anexo do Edital, durante o período de 12 (doze) meses, prorrogável até 60 (sessenta).^u_id_tipo_contrato=2295fd3ac347b210f2caffbc0501313d^u_nome_contrto=32/2024/SGG - M.I. MONTREAL INFORMATICA S.A^u_numr_contrato=32/2024 - SGG^u_numr_processo_sei=202418037008248^u_qtde_meses_vigencia=12^u_valr_total_contrato=USD;17830065,38^EQ</template><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user><view/></sys_template></record_update>]]></payload>
+        <payload_hash>-751306019</payload_hash>
+        <record_name>TEMPLATE3</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:54:29</sys_created_on>
+        <sys_id>115e6afac30fb210f2caffbc05013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6d98fee70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:54:29</sys_updated_on>
+        <type>Template</type>
+        <update_guid>dd5e6afaa60fb2100038316131cd8930</update_guid>
+        <update_guid_history>dd5e6afaa60fb2100038316131cd8930:-751306019</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:55:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_template">sys_template</sys_db_object>
+        <sys_id>58ea6caefc784c7b956c53e572754a81</sys_id>
+        <sys_metadata>b24e2afac30fb210f2caffbc0501314d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TEMPLATE3</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_template_b24e2afac30fb210f2caffbc0501314d</sys_update_name>
+        <sys_update_version display_value="sys_template_b24e2afac30fb210f2caffbc0501314d">115e6afac30fb210f2caffbc05013132</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:55:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

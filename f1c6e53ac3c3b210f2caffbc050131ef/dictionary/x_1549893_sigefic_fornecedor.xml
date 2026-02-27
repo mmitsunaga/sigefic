@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="955aebfec3c3f210f2caffbc05013187" label="Fornecedor" max_length="40" name="x_1549893_sigefic_fornecedor" text_index="true" type="collection">
+        <element label="Número do CNPJ" mandatory="true" max_length="18" name="u_numr_cnpj" type="string"/>
+        <element label="Razão Social" mandatory="true" max_length="250" name="u_nome_razao_social" type="string"/>
+        <element display="true" label="Nome Fantasia" mandatory="true" max_length="250" name="u_nome_fantasia" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_1549893_sigefic_contrato" version="2" view="workspace-sgg-sigefic-workspace-0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Contrato - Workspace SGG Sigefic Workspace 0" name="x_1549893_sigefic_contrato" related_list="NULL" sys_domain="global" view="65cc00e3ebcbb210c7b2969c0b06fc8c">20dc44e3c3cbb210f2caffbc050131a4</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_1549893_sigefic_item_contrato.u_id_contrato</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 18:04:15</sys_created_on>
+            <sys_id>24dc44e3c3cbb210f2caffbc050131a6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 18:04:15</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Contrato - Workspace SGG Sigefic Workspace 0" name="x_1549893_sigefic_contrato" related_list="NULL" sys_domain="global" view="65cc00e3ebcbb210c7b2969c0b06fc8c">20dc44e3c3cbb210f2caffbc050131a4</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>x_1549893_sigefic_perfil_profissional_contrato.u_id_contrato</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 18:04:15</sys_created_on>
+            <sys_id>a0dc44e3c3cbb210f2caffbc050131a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 18:04:15</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Contrato - Workspace SGG Sigefic Workspace 0" name="x_1549893_sigefic_contrato" related_list="NULL" sys_domain="global" view="65cc00e3ebcbb210c7b2969c0b06fc8c">20dc44e3c3cbb210f2caffbc050131a4</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>x_1549893_sigefic_servico_contrato.u_id_contrato</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 18:04:15</sys_created_on>
+            <sys_id>28dc44e3c3cbb210f2caffbc050131a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 18:04:15</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Contrato - Workspace SGG Sigefic Workspace 0</calculated_name>
+            <filter/>
+            <name>x_1549893_sigefic_contrato</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-19 18:04:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>20dc44e3c3cbb210f2caffbc050131a4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Contrato - Workspace SGG Sigefic Workspace 0</sys_name>
+            <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+            <sys_update_name>sys_ui_related_x_1549893_sigefic_contrato_workspace-sgg-sigefic-workspace-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-19 18:04:15</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace SGG Sigefic Workspace 0" name="workspace-sgg-sigefic-workspace-0">65cc00e3ebcbb210c7b2969c0b06fc8c</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

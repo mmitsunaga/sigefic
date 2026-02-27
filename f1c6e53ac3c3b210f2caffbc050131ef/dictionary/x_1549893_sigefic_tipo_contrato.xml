@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7e98693ec3c3b210f2caffbc050131f6" label="Tipo de Contrato" max_length="40" name="x_1549893_sigefic_tipo_contrato" text_index="true" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element display="true" label="Tipo do Contrato" mandatory="true" max_length="256" name="u_tipo_contrato" type="string"/>
+    </element>
+</database>

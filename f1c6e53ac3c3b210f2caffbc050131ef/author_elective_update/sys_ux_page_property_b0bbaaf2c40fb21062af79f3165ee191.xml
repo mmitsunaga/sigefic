@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>globalSearchDataConfigId</name>
+        <page display_value="">f4bbaaf2c60fb21019de6756615acba5</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>b0bbaaf2c40fb21062af79f3165ee191</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_page_property_b0bbaaf2c40fb21062af79f3165ee191</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:00</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1549893_sigefic.f4bbaaf2c60fb21019de6756615acba5.root.globalSearchDataConfigId</unique_name>
+        <value>b0bbaaf2a90fb210440fc2adb8e44b9b</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ux_page_property_b0bbaaf2c40fb21062af79f3165ee191</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>globalSearchDataConfigId</name><page display_value="">f4bbaaf2c60fb21019de6756615acba5</page><required_translations>[]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-17 21:43:00</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>b0bbaaf2c40fb21062af79f3165ee191</sys_id><sys_mod_count>0</sys_mod_count><sys_name>globalSearchDataConfigId</sys_name><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ux_page_property_b0bbaaf2c40fb21062af79f3165ee191</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-17 21:43:00</sys_updated_on><type>string</type><unique_name>x_1549893_sigefic.f4bbaaf2c60fb21019de6756615acba5.root.globalSearchDataConfigId</unique_name><value>b0bbaaf2a90fb210440fc2adb8e44b9b</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-322736034</payload_hash>
+        <record_name>globalSearchDataConfigId</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:47:20</sys_created_on>
+        <sys_id>c5da9b8bc3473210f2caffbc050131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c724af4b30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:47:20</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>85da9b8b8a473210bbcb6af9c871bdee</update_guid>
+        <update_guid_history>85da9b8b8a473210bbcb6af9c871bdee:-322736034</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:47:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>000403434dc04a4aa87d0067b33279c4</sys_id>
+        <sys_metadata>b0bbaaf2c40fb21062af79f3165ee191</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_b0bbaaf2c40fb21062af79f3165ee191</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_b0bbaaf2c40fb21062af79f3165ee191">c5da9b8bc3473210f2caffbc050131ee</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:47:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

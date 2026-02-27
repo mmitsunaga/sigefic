@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="f58c1f8fc3473210f2caffbc0501310d" sys_domain="global" table="x_1549893_sigefic_fornecedor" version="3" view="workspace-sgg-sigefic-workspace-1">
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1549893_sigefic_fornecedor</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-18 19:54:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f58c1f8fc3473210f2caffbc0501310d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1549893_sigefic_fornecedor</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+            <sys_update_name>sys_ui_section_f58c1f8fc3473210f2caffbc0501310d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-18 19:54:46</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace SGG Sigefic Workspace 1" name="workspace-sgg-sigefic-workspace-1">b17c178f484732103d879cd0e4c536b5</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ui_section_f58c1f8fc3473210f2caffbc0501310d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="f58c1f8fc3473210f2caffbc0501310d" sys_domain="global" table="x_1549893_sigefic_fornecedor" version="3" view="workspace-sgg-sigefic-workspace-1"><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1549893_sigefic_fornecedor</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-18 19:54:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f58c1f8fc3473210f2caffbc0501310d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1549893_sigefic_fornecedor</sys_name><sys_overrides/><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ui_section_f58c1f8fc3473210f2caffbc0501310d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-18 19:54:46</sys_updated_on><sys_user/><title>true</title><view display_value="Workspace SGG Sigefic Workspace 1" name="workspace-sgg-sigefic-workspace-1">b17c178f484732103d879cd0e4c536b5</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>294260752</payload_hash>
+        <record_name>Fornecedor</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:54:46</sys_created_on>
+        <sys_id>798c5f8fc3473210f2caffbc0501312c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c7251c1900000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:54:46</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>3d8c5f8fb0473210c1451be7dbb3ce2b</update_guid>
+        <update_guid_history>3d8c5f8fb0473210c1451be7dbb3ce2b:294260752</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 23:54:18</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>1d3a10ba9dcc4b11bafb4926b5906739</sys_id>
+        <sys_metadata>f58c1f8fc3473210f2caffbc0501310d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1549893_sigefic_fornecedor</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent display_value="Sigefic Fornecedor">955aebfec3c3f210f2caffbc05013187</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ui_section_f58c1f8fc3473210f2caffbc0501310d</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_f58c1f8fc3473210f2caffbc0501310d">798c5f8fc3473210f2caffbc0501312c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 23:54:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

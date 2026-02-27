@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="DELETE">
+        <active>true</active>
+        <configuration display_value="SGG Sigefic Workspace_menu_config">4abb6ef2c30fb210f2caffbc05013123</configuration>
+        <description/>
+        <order>200</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4ebb6ef2c30fb210f2caffbc05013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Item do Contrato</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_ux_list_category_4ebb6ef2c30fb210f2caffbc05013141</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:03</sys_updated_on>
+        <title>Item do Contrato</title>
+    </sys_ux_list_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</application>
+        <file_path/>
+        <instance_id>e0742d473be70614baf6048aa4e45ad8</instance_id>
+        <instance_name>dev279158</instance_name>
+        <name>sys_ux_list_category_4ebb6ef2c30fb210f2caffbc05013141</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category"><sys_ux_list_category action="INSERT_OR_UPDATE"><active>true</active><configuration display_value="SGG Sigefic Workspace_menu_config">4abb6ef2c30fb210f2caffbc05013123</configuration><description/><order>200</order><sys_class_name>sys_ux_list_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-17 21:43:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4ebb6ef2c30fb210f2caffbc05013141</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Item do Contrato</sys_name><sys_overrides/><sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package><sys_policy/><sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope><sys_update_name>sys_ux_list_category_4ebb6ef2c30fb210f2caffbc05013141</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-17 21:43:03</sys_updated_on><title>Item do Contrato</title></sys_ux_list_category></record_update>]]></payload>
+        <payload_hash>-1033006378</payload_hash>
+        <record_name>Item do Contrato</record_name>
+        <reverted_from/>
+        <source>f1c6e53ac3c3b210f2caffbc050131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 21:43:03</sys_created_on>
+        <sys_id>0ebb6ef2c30fb210f2caffbc05013144</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6d8e887a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 21:43:03</sys_updated_on>
+        <type>UX List Category</type>
+        <update_guid>cabb6ef2470fb2106327a0b64af07a43</update_guid>
+        <update_guid_history>cabb6ef2470fb2106327a0b64af07a43:-1033006378</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-18 19:47:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_list_category">sys_ux_list_category</sys_db_object>
+        <sys_id>8f468930d74943f28356d4af087decc9</sys_id>
+        <sys_metadata>4ebb6ef2c30fb210f2caffbc05013141</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Item do Contrato</sys_name>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_scope_delete display_value="">0b9c30e5ca524f04b01e7ef892af0304</sys_scope_delete>
+        <sys_update_name>sys_ux_list_category_4ebb6ef2c30fb210f2caffbc05013141</sys_update_name>
+        <sys_update_version display_value="sys_ux_list_category_4ebb6ef2c30fb210f2caffbc05013141">0ebb6ef2c30fb210f2caffbc05013144</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-18 19:47:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

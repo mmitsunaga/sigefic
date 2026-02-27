@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>u_id_tipo_contrato</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Alterar Tipo de Contrato</name>
+        <order/>
+        <script><![CDATA[function onChange(){
+	var tipo = g_form.getValue('u_id_tipo_contrato');
+	if (tipo == '2295fd3ac347b210f2caffbc0501313d') {
+		g_form.showRelatedList('x_1549893_sigefic_perfil_profissional_contrato.u_id_contrato');
+		g_form.hideRelatedList('x_1549893_sigefic_servico_contrato.u_id_contrato');		
+	} else {
+		g_form.hideRelatedList('x_1549893_sigefic_perfil_profissional_contrato.u_id_contrato');
+		g_form.showRelatedList('x_1549893_sigefic_servico_contrato.u_id_contrato');
+	}
+}
+
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-19 00:44:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9cfdd053c38f3210f2caffbc05013107</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Alterar Tipo de Contrato</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sigefic" source="x_1549893_sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sigefic">f1c6e53ac3c3b210f2caffbc050131ef</sys_scope>
+        <sys_update_name>sys_script_client_9cfdd053c38f3210f2caffbc05013107</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-19 18:10:30</sys_updated_on>
+        <table>x_1549893_sigefic_contrato</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
